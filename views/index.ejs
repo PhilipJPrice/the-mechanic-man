@@ -3,7 +3,7 @@
   const tel = 'tel:+18012880308';
   const email = 'scott@mechanicman.com';
   const wix = 'https://static.wixstatic.com/media/';
-  const img = (id, w, h) => `${wix}${id}/v1/fill/w_${w},h_${h},al_c,q_85/${id}`;
+  const img = id => `/images/${id}`;
 
   const highlights = [
     { icon: 'engine', title: 'Engines and transmissions', text: 'Check engine lights, engine repair, timing belts and transmission replacement.' },
