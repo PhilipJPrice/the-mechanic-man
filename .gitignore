@@ -1,0 +1,55 @@
+# Dependencies
+node_modules/
+jspm_packages/
+
+# Environment variables & secrets
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Runtime data & process files
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Build & compilation outputs (TypeScript, bundlers, etc.)
+dist/
+build/
+.next/
+out/
+
+# Testing & coverage
+coverage/
+.nyc_output/
+
+# Caches & temporary files
+.npm
+.eslintcache
+.cache/
+.node_repl_history
+*.tgz
+.yarn-integrity
+
+# OS-generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+
+# IDE & editor directories
+.vscode/
+.idea/
+*.swp
+*.swo
